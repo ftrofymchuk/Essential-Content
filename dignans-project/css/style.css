@@ -1,3 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lora&display=swap');
+
 *{
     box-sizing: border-box;
 }
@@ -7,5 +11,57 @@ body {
   color: #263D30;
   background-color: #F7F4EC;
   line-height: 1.6;
+  font-family: "Inter";
 }
 
+header{
+    width: 95%;
+    justify-self: center;
+}
+
+.navigation{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-bar{
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+}
+
+.nav-bar a{
+    color: #263D30;
+}
+
+a, li{
+    text-decoration: none;
+    list-style: none;
+}
+
+.header-title h2, p{
+    margin-block-start: 0;
+    margin-block-end: 0;
+    color: #294D3C;
+    align-items: center;
+}
+
+.header-title h2{
+    font-family: "Lora", serif;
+    font-size: 40px;
+    font-weight: lighter;
+}
+
+.sub-title{
+    font-family: "Inter";
+    font-size: 9px;
+    font-weight: bolder;
+}
+
+.current-page{
+    text-decoration: underline 1.5px;
+    text-underline-offset: 8px;
+    font-weight: bold;
+}
